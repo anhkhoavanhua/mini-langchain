@@ -41,12 +41,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/khoahua/mini-langchain.git"
+    "url": "https://github.com/anhkhoavanhua/mini-langchain.git"
   },
   "bugs": {
-    "url": "https://github.com/khoahua/mini-langchain/issues"
+    "url": "https://github.com/anhkhoavanhua/mini-langchain/issues"
   },
-  "homepage": "https://github.com/khoahua/mini-langchain#readme",
+  "homepage": "https://github.com/anhkhoavanhua/mini-langchain#readme",
   "dependencies": {
     "axios": "^1.6.0",
     "dotenv": "^16.3.1",
